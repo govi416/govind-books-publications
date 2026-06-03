@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Govind Books Publications</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#222;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+color:white;
+padding:20px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1400&q=80');
+background-size:cover;
+background-position:center;
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#f59e0b;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#1e3a8a;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#1e3a8a;
+}
+
+.stats{
+background:#1e3a8a;
+color:white;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat{
+padding:25px;
+}
+
+.stat h2{
+font-size:45px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.contact{
+background:#0f172a;
+color:white;
+}
+
+.contact-box{
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.contact-box p{
+margin:10px 0;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:25px;
+font-size:14px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:40px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">GPB</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Govind Books Publications</h1>
+
+<p>
+Providing handwriting and documentation project opportunities with professional support and clear project guidelines.
+</p>
+
+<a href="#contact" class="btn">Get Started</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<div>
+<h3>Since 2016</h3>
+
+<p>
+Govind Books Publications has been involved in documentation and handwriting-related project coordination. Our goal is to provide structured project opportunities with transparent communication and professional support.
+</p>
+
+<br>
+
+<p>
+We focus on weekly and monthly assignments and assist participants with project instructions and submission processes.
+</p>
+
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80">
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stats-grid">
+
+<div class="stat">
+<h2>2016</h2>
+<p>Established</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Projects Coordinated</p>
+</div>
+
+<div class="stat">
+<h2>1000+</h2>
+<p>Participants</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Support</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Weekly Projects</h3>
+<p>Structured assignments with defined schedules and guidelines.</p>
+</div>
+
+<div class="card">
+<h3>Monthly Projects</h3>
+<p>Long-term documentation and handwriting project opportunities.</p>
+</div>
+
+<div class="card">
+<h3>Project Assistance</h3>
+<p>Support regarding project instructions and submissions.</p>
+</div>
+
+<div class="card">
+<h3>Evaluation Process</h3>
+<p>Projects are reviewed according to quality requirements.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2 class="section-title">Participant Feedback</h2>
+
+<div class="card-grid">
+
+<div class="review">
+<p>
+"Project instructions were easy to understand and the support team was helpful."
+</p>
+<br>
+<strong>Priya Sharma</strong>
+</div>
+
+<div class="review">
+<p>
+"Good communication and organized workflow throughout the project."
+</p>
+<br>
+<strong>Rohit Kumar</strong>
+</div>
+
+<div class="review">
+<p>
+"Professional experience and smooth submission process."
+</p>
+<br>
+<strong>Neha Verma</strong>
+</div>
+
+<div class="review">
+<p>
+"Clear guidance was provided whenever required."
+</p>
+<br>
+<strong>Aman Singh</strong>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="contact-box">
+
+<h2 class="section-title" style="color:white;">Contact Us</h2>
+
+<p><strong>Govind Books Publications</strong></p>
+
+<p>
+Wazirabad Road, Bhopura,<br>
+Near Hindon Airport (QAH)
+</p>
+
+<p>
+📧 govindbookspublications@gmail.com
+</p>
+
+<p>
+Monday - Saturday | 9:00 AM - 6:00 PM
+</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2016 @GPB | All Rights Reserved
+</footer>
+
+</body>
+</html>
